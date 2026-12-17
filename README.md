@@ -226,6 +226,22 @@ Beginner-friendly to-do app: Bootstrap UI, localStorage tasks with filters, and 
 <br/><img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://bin-chicken-bistro.vercel.app"><img src="assets/screens/featured-bin-chicken-bistro.jpg" alt="Bin Chicken Bistro"/></a>
+<br/><b>Bin Chicken Bistro</b><br/>
+Parody fine dining for Perth's most discerning diner, the Australian White Ibis. Five-course menu, bin reviews, and a Head Critic who has been escorted from seven bins.
+<br/><a href="https://bin-chicken-bistro.vercel.app">Live demo</a> · <a href="https://github.com/thedalycreative/bin-chicken-bistro">Repo</a>
+<br/><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+</td>
+<td width="50%" valign="top">
+<a href="https://better-sense-wa.vercel.app"><img src="assets/screens/featured-better-sense-wa.jpg" alt="Better Sense WA"/></a>
+<br/><b>Better Sense WA</b><br/>
+Concept site for accessible mental health guidance, designed around the deafblind community in WA: a six-question support quiz, a plain-English cost guide and 19 articles.
+<br/><a href="https://better-sense-wa.vercel.app">Live demo</a> · <a href="https://github.com/thedalycreative/better-sense-wa">Repo</a>
+<br/><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+</td>
+</tr>
 </table>
 
 ---
