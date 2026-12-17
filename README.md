@@ -242,6 +242,15 @@ Concept site for accessible mental health guidance, designed around the deafblin
 <br/><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://long-way-east.vercel.app"><img src="assets/screens/featured-long-way-east.jpg" alt="The Long Way East"/></a>
+<br/><b>The Long Way East</b><br/>
+A Perth to Melbourne road trip, mapped: 12 stops, 5,400 km and one very long dirt road. Hover over the route for distances and driving times, or pick a stop to open it. We could fly it in four hours. We are not flying it.
+<br/><a href="https://long-way-east.vercel.app">Live demo</a> · <a href="https://github.com/thedalycreative/long-way-east">Repo</a>
+<br/><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+</td>
+</tr>
 </table>
 
 ---
